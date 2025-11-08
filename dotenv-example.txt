@@ -1,0 +1,5 @@
+APP_ADDRESS = "0.0.0.0"
+PORT = 7000
+ 
+#* debug
+DEBUG = 'false'
